@@ -38,27 +38,26 @@
 
 ---
 
-###  איך זה עובד – דוגמה בסיסית
+##  איך זה עובד – דוגמה בסיסית
 
-#### שלב 0 (אקסיומה):
+**שלב 0 (אקסיומה):**
 
 ```
 F
 ```
 
-#### חוק:
+ **חוק:**
 
 ```
 F → F+F−F−F+F
 ```
 
-#### שלב 1:
+**1 שלב:**
 
 ```
 F+F−F−F+F
 ```
-
-#### שלב 2:
+**שלב 2:**
 
 מחליפים כל `F` לפי החוק שוב → המחרוזת נהיית ארוכה ומסועפת יותר.
 
@@ -66,7 +65,7 @@ F+F−F−F+F
 
 ###  ציור הגרפיקה
 
-כדי להפוך את המחרוזת ש-L-System מייצר לגרפיקה, משתמשים ב**Turtle Graphics** (גרפיקה בסגנון צב):
+כדי להפוך את המחרוזת ש-L-System מייצר לגרפיקה, משתמשים ב **Turtle Graphics** (גרפיקה בסגנון צב):
 
 * מתחילים בנקודה מסוימת, עם כיוון מסוים.
 * עוברים על המחרוזת סמל אחר סמל:
@@ -85,7 +84,13 @@ F+F−F−F+F
 
 * **פשטות מול מורכבות**: מספר חוקים קטן יכול ליצור דפוסים מורכבים ומרהיבים.
 * **שחזור צמחים טבעיים**: L-System משקף את הדפוסים האמיתיים בצמחים.
+### דוגמאות 
+* [עץ](https://hananel42.github.io/L-system-studio/?data=eyJheGlvbSI6IlgiLCJydWxlcyI6W3siYSI6IlgiLCJiIjoiRitbWC1bRitYXVtGLVhdXS0ifSx7ImEiOiJGIiwiYiI6IkUifSx7ImEiOiJFIiwiYiI6IkVFIn1dLCJzeW1ib2xzIjp7IkYiOnsidHlwZSI6ImRyYXciLCJjb2xvciI6IiMwMDAwZmYiLCJsZW5ndGgiOjZ9LCIrIjp7InR5cGUiOiJ0dXJuIiwiYW5nbGUiOjI1fSwiLSI6eyJ0eXBlIjoidHVybiIsImFuZ2xlIjotMjV9LCJbIjp7InR5cGUiOiJwdXNoIn0sIl0iOnsidHlwZSI6InBvcCJ9LCJYIjp7InR5cGUiOiJkcmF3IiwibGVuZ3RoIjo2LCJjb2xvciI6IiMwMGZmMDAifSwiRSI6eyJ0eXBlIjoiZHJhdyIsImxlbmd0aCI6NiwiY29sb3IiOiIjZmYwMDAwIn19LCJpdGVyYXRpb25zIjo5LCJsZW5ndGgiOjZ9)
+
+* [משהו אחר](https://hananel42.github.io/L-system-studio/?data=eyJheGlvbSI6IltYXStbWF0rW1hdK1tYXStbWF0rW1hdK1tYXStbWF0rW1hdK1tYXStbWF0rW1hdIiwicnVsZXMiOlt7ImEiOiJYIiwiYiI6IkZbK1hdWy1YXSJ9LHsiYSI6IkYiLCJiIjoiRltYXUYifV0sInN5bWJvbHMiOnsiRiI6eyJ0eXBlIjoiZHJhdyIsImNvbG9yIjoiI2ZmMDAwMCIsImxlbmd0aCI6Nn0sIisiOnsidHlwZSI6InR1cm4iLCJhbmdsZSI6MzB9LCItIjp7InR5cGUiOiJ0dXJuIiwiYW5nbGUiOi0zMH0sIlsiOnsidHlwZSI6InB1c2gifSwiXSI6eyJ0eXBlIjoicG9wIn0sIlgiOnsidHlwZSI6ImRyYXciLCJsZW5ndGgiOjYsImNvbG9yIjoiI2ZmZmYwMCJ9fSwiaXRlcmF0aW9ucyI6OSwibGVuZ3RoIjo2fQ==)
+
 
 ---
-האתר - https://hananel42.github.io/L-system-studio/
-ראה וויקיפדיה - https://en.wikipedia.org/wiki/L-system?wprov=sfla1
+ [בקר באתר](https://hananel42.github.io/L-system-studio/)
+
+[Wikipedia](https://en.wikipedia.org/wiki/L-system?wprov=sfla1)
