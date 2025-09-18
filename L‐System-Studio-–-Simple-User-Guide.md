@@ -35,8 +35,9 @@ You don’t need to know any programming – everything works through the interf
    * **Save** – download your pattern as a JSON file
    * **Load** – open a previously saved pattern
    * **Share Link** – copy a link to share your current pattern
-9. **Open Animation:** Click **Open Animation** to see your pattern grow step by step.
 
+9. **Open Animation:** Click **Open Animation** to see your pattern grow step by step.
+* [Simple tree animation](https://hananel42.github.io/L-system-studio/animation.html?data=eyJheGlvbSI6IlgiLCJydWxlcyI6W3siYSI6IlgiLCJiIjoiRitbRi1bRitYXVtGLVhdK1hdLS1YIn0seyJhIjoiRiIsImIiOiJGRiJ9XSwic3ltYm9scyI6eyJGIjp7InR5cGUiOiJkcmF3IiwiY29sb3IiOiIjZmYwMDAwIiwibGVuZ3RoIjo2fSwiKyI6eyJ0eXBlIjoidHVybiIsImFuZ2xlIjoyNX0sIi0iOnsidHlwZSI6InR1cm4iLCJhbmdsZSI6LTI1fSwiWyI6eyJ0eXBlIjoicHVzaCJ9LCJdIjp7InR5cGUiOiJwb3AifSwiWCI6eyJ0eXBlIjoiZHJhdyIsImxlbmd0aCI6NiwiY29sb3IiOiIjMDBmZjAwIn19LCJpdGVyYXRpb25zIjo1LCJsZW5ndGgiOjZ9)
 ---
 
 ## Tips
