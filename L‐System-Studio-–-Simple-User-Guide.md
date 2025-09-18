@@ -7,7 +7,7 @@ You don’t need to know any programming – everything works through the interf
 
 ## How to Use
 
-1. **Open the editor:** Click **Open Editor** on the top left.
+1. **Open the editor:** Click **Open Editor** on the top right.
 2. **Set the Axiom:** This is the starting symbol for your pattern. Usually `F` or `X`.
 3. **Add Rules:** Each rule tells the system how to grow the pattern.
 
