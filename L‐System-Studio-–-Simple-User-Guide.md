@@ -1,3 +1,4 @@
+![alt](https://hananel42.github.io/L-system-studio/icon.png)
 # What is L-System Studio?
 
 L-System Studio is a tool to **create and visualize patterns** that look like plants, trees, or fractals.
