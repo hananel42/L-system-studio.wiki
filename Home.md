@@ -40,8 +40,7 @@ You can modify the rules and parameters and see the changes immediately.
    git clone https://github.com/hananel42/L-system-studio.git
    ```
 2. Open `index.html` in a web browser.
-3. Open `animation.html` to view live animations.
-4. Edit rules and parameters to create your own patterns.
+3. Edit rules and parameters to create your own patterns.
 
 ---
 
